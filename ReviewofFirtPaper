@@ -1,0 +1,19 @@
+SUBMISSION: 3199
+TITLE: Modeling Zero-Day Attacks on Financial Critical Infrastructure Using Interval-Valued Semiring Attack-Defense Trees
+
+----------------------- REVIEW 1 ---------------------
+SUBMISSION: 3199
+TITLE: Modeling Zero-Day Attacks on Financial Critical Infrastructure Using Interval-Valued Semiring Attack-Defense Trees
+
+----------- Overall evaluation -----------
+SCORE: 0 (borderline paper)
+----- TEXT:
+This paper proposes an interval-valued semiring framework for Attack-Defense Trees to model zero-day attacks on financial critical infrastructure. 
+The theoretical contributions including distinguishing between resource-constrained and resource-unbounded attackers, preserving non-dominated attack 
+options through Pareto interval sets, introducing Interval-Weighted AttackRank for prioritization, and supporting budget-constrained defense portfolio optimization. 
+The mathematical foundation is rigorous.
+Nevertheless, there is room for improvement in the empirical validation. The current numerical examples are based on illustrative data; 
+the results would be more convincing if they were combined with real or calibrated threat intelligence. In addition, a quantitative 
+comparison with existing scalar-based approaches is currently missing, and the practical method for obtaining interval bounds 
+in operational settings also deserves further discussion.Overall, the proposed approach is innovative to a certain extent.
+I suggest that the revision strengthen the experimental support and comparative analysis to enhance credibility.
